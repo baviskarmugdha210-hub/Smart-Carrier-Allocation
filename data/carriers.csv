@@ -1,0 +1,7 @@
+carrier,cost_per_km,fixed_fee,late_probability,monthly_capacity
+Carrier A,2.8,500,0.12,420
+Carrier B,2.5,600,0.2,400
+Carrier C,3.0,450,0.08,380
+Carrier D,2.6,550,0.16,400
+Carrier E,3.2,400,0.06,350
+Carrier F,2.4,650,0.1,420
